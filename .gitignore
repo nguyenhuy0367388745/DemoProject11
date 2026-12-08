@@ -1,0 +1,9 @@
+node_modules/
+.env
+artifacts/
+cache/
+coverage/
+frontend/node_modules/
+frontend/dist/
+gas-report.txt
+test-results.txt

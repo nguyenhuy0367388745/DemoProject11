@@ -1,0 +1,31 @@
+{
+  "name": "p2p-collateral-lending",
+  "version": "1.0.0",
+  "description": "Peer-to-Peer Lending with ETH Collateral on Ethereum/Ganache",
+  "scripts": {
+    "ganache": "ganache --port 8545 --chain.chainId 1337 --wallet.seed p2p-lending-demo-seed",
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "test:gas": "cross-env REPORT_GAS=true npx hardhat test",
+    "deploy:ganache": "npx hardhat run scripts/deploy.js --network ganache",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network hardhat"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "p2p-lending",
+    "collateral",
+    "defi",
+    "ganache",
+    "hardhat"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.6.1",
+    "ganache": "^7.9.2",
+    "hardhat": "^2.30.0"
+  }
+}
